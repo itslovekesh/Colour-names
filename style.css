@@ -1,0 +1,57 @@
+html{
+    margin: 0;
+}
+span {
+    display: block;
+
+}
+.container {
+    text-align: center;
+    margin: 40px auto;
+    max-width: 800px; /* Center the container */
+}
+.Canvas{
+  display: grid;
+  grid-template-columns: repeat(6, 40px); /* 5 columns, each 40px wide */
+  grid-gap: 20px; /* gap between buttons */
+  justify-content: center; /* center grid horizontally */
+  margin: 2px auto; /* spacing around grid */
+}
+
+.button{
+    width: 50px;
+    height: 50px;
+    border: solid black 2px;
+    display: inline-block;
+
+}
+#red       { background-color: red; }
+#yellow    { background-color: yellow; }
+#blue      { background-color: blue; }
+#green     { background-color: green; }
+#pink      { background-color: pink; }
+#purple    { background-color: purple; }
+#orange    { background-color: orange; }
+#teal      { background-color: teal; }
+#lime      { background-color: lime; }
+#cyan      { background-color: cyan; }
+#magenta   { background-color: magenta; }
+#brown     { background-color: brown; }
+#navy      { background-color: navy; }
+#maroon    { background-color: maroon; }
+#olive     { background-color: olive; }
+#silver    { background-color: silver; }
+#gray      { background-color: gray; }
+#black     { background-color: black; }
+#gold      { background-color: gold; }
+#coral     { background-color: coral; }
+#salmon    { background-color: salmon; }
+#orchid    { background-color: orchid; }
+#plum      { background-color: plum; }
+#indigo    { background-color: indigo; }
+#crimson   { background-color: crimson; }
+#khaki     { background-color: khaki; }
+#lavender  { background-color: lavender; }
+#mint      { background-color: #98ff98; } /* light green mint */
+#peach     { background-color: #ffe5b4; }
+#white     { background-color: white; }
